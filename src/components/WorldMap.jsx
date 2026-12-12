@@ -2,21 +2,21 @@ import { useEffect, useState } from 'react';
 // Natural Earth world geometry in a Robinson projection.
 import worldMapPaths from '../assets/world-map-paths.json';
 
-export default function WorldMap() {
+export default function WorldMap({ dimBackground = false }) {
   const filterId = 'world-map-land-shadow';
-  const [isScrolled, setIsScrolled] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(dimBackground);
 
   useEffect(() => {
-    const updateScrollState = () => setIsScrolled(window.scrollY > 140);
+    const updateScrollState = () => setIsScrolled(dimBackground || window.scrollY > 140);
 
     updateScrollState();
     window.addEventListener('scroll', updateScrollState, { passive: true });
     return () => window.removeEventListener('scroll', updateScrollState);
-  }, []);
+  }, [dimBackground]);
 
   return (
     <div
-      className={`map-stage${isScrolled ? ' is-scrolled' : ''}`}
+      className={`map-stage${isScrolled ? ' is-scrolled' : ''}${dimBackground ? ' service-page-map' : ''}`}
       onDoubleClick={(event) => event.preventDefault()}
     >
     <section className="map-art map-background" aria-label="Versa Craft Limited worldwide">

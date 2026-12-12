@@ -1,5 +1,5 @@
 import logoSymbol from '../assets/vcl-symbol-clean.png';
-import { ArrowUpRight } from 'lucide-react';
+import { getHomeHref, getServiceHref, services } from './serviceCatalog';
 
 function SocialIcon({ name }) {
   const props = { viewBox: '0 0 24 24', width: 17, height: 17, 'aria-hidden': true };
@@ -19,23 +19,13 @@ const socialLinks = [
 export default function Footer() {
   return (
     <footer className="footer" id="contact">
-      <div className="contact-section section-pad">
-        <div className="contact-copy"><span className="eyebrow">LET'S BUILD THE FUTURE, TOGETHER</span><h2>Have a project<br />in <em>mind?</em></h2><p>Tell us what you need. Our team will help you find the right people and the right next step.</p><a className="button-primary" href="mailto:info@versacraft.co">Start a conversation <ArrowUpRight size={17} /></a></div>
-        <div className="contact-details">
-          <a className="contact-item" href="https://maps.google.com/?q=Rakhi+Tower,+Arichpur+Road,+Tongi,+Gazipur,+Dhaka,+Bangladesh" target="_blank" rel="noreferrer"><span>01 / HOME OFFICE</span><b>Rakhi Tower, Arichpur Road,<br />Tongi, Gazipur, Dhaka, Bangladesh</b><ArrowUpRight size={15} /></a>
-          <a className="contact-item" href="tel:+8801818848850"><span>02 / CALL OUR TEAM</span><b>+88 01818 848850</b><ArrowUpRight size={15} /></a>
-          <a className="contact-item" href="mailto:info@versacraft.co"><span>03 / EMAIL US</span><b>info@versacraft.co</b><ArrowUpRight size={15} /></a>
-          <a className="contact-item" href="mailto:support@versacraft.co"><span>04 / CORPORATE SUPPORT</span><b>support@versacraft.co</b><ArrowUpRight size={15} /></a>
-          <p className="contact-note">Dedicated on-call technical support is available for corporate clients.</p>
-        </div>
-      </div>
       <div className="footer-main">
-          <div className="footer-brand-column"><a className="footer-logo" href="#home" aria-label="VersaCraft Limited home"><img src={logoSymbol} alt="" /><span><strong>VersaCraft <em>Limited</em></strong><small>Multifaceted services &amp; expertise</small></span></a><p>A hybrid tech-engineering ecosystem.<br />Rooted in Bangladesh, ready for what&apos;s next.</p><div className="footer-socials"><span>CONNECT WITH US</span><div>{socialLinks.map((social) => <a key={social.name} href={social.href} target="_blank" rel="noreferrer" aria-label={`VersaCraft on ${social.name}`}><SocialIcon name={social.name} /></a>)}</div></div></div>
-        <div className="footer-group"><h3>About VCL</h3><a href="#about">Our story</a><a href="#pillars">Core pillars</a><a href="#approach">How we work</a><a href="#compliance">Safety &amp; compliance</a></div>
-        <div className="footer-group"><h3>Resources</h3><a href="mailto:info@versacraft.co">Contact us</a><a href="mailto:support@versacraft.co">Corporate support</a><a href="#industries">Industries</a><a href="#partners">Our partners</a></div>
-        <div className="footer-group"><h3>Our services</h3><a href="#services">Home &amp; facility care</a><a href="#services">Engineering &amp; automation</a><a href="#services">Technology, software &amp; AI</a><a href="#services">Digital &amp; corporate services</a></div>
+          <div className="footer-brand-column"><a className="footer-logo" href={getHomeHref()} aria-label="VersaCraft Limited home"><img src={logoSymbol} alt="" /><span><strong>VersaCraft <em>Limited</em></strong><small>Multifaceted services &amp; expertise</small></span></a><p>A hybrid tech-engineering ecosystem.<br />Rooted in Bangladesh, ready for what&apos;s next.</p><div className="footer-socials"><span>CONNECT WITH US</span><div>{socialLinks.map((social) => <a key={social.name} href={social.href} target="_blank" rel="noreferrer" aria-label={`VersaCraft on ${social.name}`}><SocialIcon name={social.name} /></a>)}</div></div></div>
+        <div className="footer-group"><h3>About VCL</h3><a href={getHomeHref('about')}>Our story</a><a href={getHomeHref('pillars')}>Core pillars</a><a href={getHomeHref('approach')}>How we work</a><a href={getHomeHref('compliance')}>Safety &amp; compliance</a></div>
+        <div className="footer-group"><h3>Resources</h3><a href="mailto:info@versacraft.co">Contact us</a><a href="mailto:support@versacraft.co">Corporate support</a><a href={getHomeHref('industries')}>Industries</a><a href={getHomeHref('partners')}>Our partners</a></div>
+        <div className="footer-group"><h3>Our services</h3>{services.map((service) => <a key={service.slug} href={getServiceHref(service)}>{service.title}</a>)}</div>
       </div>
-      <div className="footer-bottom"><small>© {new Date().getFullYear()} VersaCraft Limited · Prepared by VersaRoots Holdings</small><a href="#home">Back to top ↑</a></div>
+      <div className="footer-bottom"><small>© {new Date().getFullYear()} VersaCraft Limited · Prepared by VersaRoots Holdings</small><a href={getHomeHref()}>Back to top ↑</a></div>
     </footer>
   );
 }
