@@ -372,6 +372,10 @@ export function getServiceHref(service) {
   return `${import.meta.env.BASE_URL}?service=${encodeURIComponent(service.slug)}`;
 }
 
+export function getTopicHref(topic) {
+  return `${import.meta.env.BASE_URL}?topic=${encodeURIComponent(topic.slug)}`;
+}
+
 export function getHomeHref(anchor = 'home') {
   return `${import.meta.env.BASE_URL}#${anchor}`;
 }

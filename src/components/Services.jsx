@@ -10,6 +10,7 @@ export default function Services() {
       </div>
       <div className="service-grid">
         {services.map((service) => <article className="service-card" key={service.number}>
+          <img className="service-card-image" src={service.image} alt={service.imageAlt} loading="lazy" />
           <div className="card-top"><span>{service.number} / SERVICE</span><span className="service-icon">{service.icon}</span></div>
           <h3>{service.title}</h3><p>{service.summary}</p>
           <ul>{service.groups.flatMap((group) => group.topics).slice(0, 4).map((topic) => <li key={topic.slug}><span />{topic.title}</li>)}</ul>

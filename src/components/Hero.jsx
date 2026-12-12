@@ -1,5 +1,4 @@
 import { ArrowDown, ArrowUpRight, BadgeCheck, Clock3, Sparkles } from 'lucide-react';
-import logoSymbol from '../assets/vcl-symbol-clean.png';
 
 export default function Hero() {
   return (
@@ -13,10 +12,8 @@ export default function Hero() {
           <a className="button-primary" href="#services">Explore our services <ArrowUpRight size={17} /></a>
           <a className="text-link" href="#about">Meet VersaCraft <ArrowDown size={15} /></a>
         </div>
-        <div className="hero-prepared"><span>PREPARED BY</span><b>VersaRoots Holdings</b></div>
       </div>
       <div className="hero-art" aria-label="VersaCraft Limited brand illustration">
-        <img className="hero-art-watermark" src={logoSymbol} alt="" />
         <div className="hero-art-logo"><span>VersaCraft</span></div>
         <div className="hero-art-orbit hero-art-orbit-one" />
         <div className="hero-art-orbit hero-art-orbit-two" />

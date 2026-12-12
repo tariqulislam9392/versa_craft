@@ -4,7 +4,7 @@ import logo from '../assets/vcl-symbol-transparent.png';
 import basidAliPhoto from '../assets/team/basid-ali.png';
 import hmRubelMiahPhoto from '../assets/team/hm-rubel-miah.png';
 import mdNaimHossainPhoto from '../assets/team/md-naim-hossain.png';
-import { getHomeHref, getServiceHref, services } from './serviceCatalog';
+import { getHomeHref, getServiceHref, getTopicHref, services } from './serviceCatalog';
 
 const serviceCategories = services;
 const selectedServiceCategoryKey = 'versaCraftSelectedServiceCategory';
@@ -13,7 +13,8 @@ const whatsappHref = 'https://wa.me/8801818848850';
 const links = [
   { label: 'About', href: getHomeHref('about') },
   { label: 'Industries', href: getHomeHref('industries') },
-  { label: 'Partners', href: getHomeHref('partners') },
+  { label: 'Client List', href: getHomeHref('partners') },
+  { label: 'Our Supporting Partner', href: getHomeHref('partners') },
 ];
 
 export default function Navbar() {
@@ -36,13 +37,6 @@ export default function Navbar() {
     setTeamOpen(false);
     setTalkOptionsOpen(false);
   }, []);
-
-  const showTalkOptions = () => {
-    setOpen(false);
-    setProductsOpen(false);
-    setTeamOpen(false);
-    setTalkOptionsOpen(true);
-  };
 
   const selectCategory = (index) => {
     setActiveCategory(index);
@@ -99,9 +93,7 @@ export default function Navbar() {
             Team <ChevronDown size={14} />
           </button>
           {links.map((link) => <a key={link.label} href={link.href} onClick={closeMenus}>{link.label}</a>)}
-          <button className="mobile-login" type="button" aria-haspopup="dialog" aria-expanded={talkOptionsOpen} onClick={showTalkOptions}>Let&apos;s talk <ArrowUpRight size={16} /></button>
         </div>
-        <button className="nav-cta" type="button" aria-haspopup="dialog" aria-expanded={talkOptionsOpen} onClick={showTalkOptions}>Let&apos;s talk <ArrowUpRight size={16} /></button>
         <button className="menu-toggle" type="button" onClick={() => { setOpen(!open); setProductsOpen(false); setTeamOpen(false); }} aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}>
           {open ? <X size={22} /> : <Menu size={22} />}
         </button>
@@ -122,7 +114,7 @@ export default function Navbar() {
               {active.groups.map((group) => (
                 <section className="mega-group" key={group.title}>
                   <h2>{group.title}</h2>
-                  <ul>{group.topics.map((topic) => <li key={topic.slug}><a href={getServiceHref(active)} onClick={closeMenus}>{topic.title}<ArrowUpRight size={13} /></a></li>)}</ul>
+                  <ul>{group.topics.map((topic) => <li key={topic.slug}><a href={getTopicHref(topic)} onClick={closeMenus}>{topic.title}<ArrowUpRight size={13} /></a></li>)}</ul>
                 </section>
               ))}
             </div>

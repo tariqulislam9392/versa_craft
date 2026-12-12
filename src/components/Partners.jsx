@@ -101,8 +101,8 @@ export default function Partners() {
   };
 
   return (
-    <section className="partners" id="partners" aria-label="Trusted by industry leaders">
-      <div className="partner-intro"><span className="eyebrow">TRUSTED BY INDUSTRY LEADERS</span><h2>Better work<br /><em>starts together.</em></h2><a href="#contact">Become a partner <ArrowUpRight size={15} /></a></div>
+    <section className="partners" id="partners" aria-label="Client list">
+      <div className="partner-intro"><span className="eyebrow">TRUSTED BY INDUSTRY LEADERS</span><h2>Better work<br /><em>starts together.</em></h2><a href="#contact">Our Valuable Clients <ArrowUpRight size={15} /></a></div>
       <div
         className={`ticker-window${isDragging ? ' is-dragging' : ''}`}
         ref={tickerRef}

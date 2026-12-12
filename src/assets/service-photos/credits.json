@@ -1,0 +1,462 @@
+{
+  "hvac-ac": {
+    "id": "l_Vn4HlFQVw",
+    "title": "HVAC & AC installation and repair",
+    "alt": "a group of air conditioners sitting next to each other",
+    "photographer": "Kettenreaktion",
+    "photographerUrl": "https://unsplash.com/@kettenreaktion",
+    "photoUrl": "https://unsplash.com/photos/a-group-of-air-conditioners-sitting-next-to-each-other-l_Vn4HlFQVw",
+    "license": "Unsplash License",
+    "image": "hvac-ac.jpg"
+  },
+  "plumbing-sanitary": {
+    "id": "wzIjLL4KB-4",
+    "title": "Plumbing & sanitary solutions",
+    "alt": "a man working on a pipe in a cabinet",
+    "photographer": "Timur Shakerzianov",
+    "photographerUrl": "https://unsplash.com/@shaker_jpg",
+    "photoUrl": "https://unsplash.com/photos/a-man-working-on-a-pipe-in-a-cabinet-wzIjLL4KB-4",
+    "license": "Unsplash License",
+    "image": "plumbing-sanitary.jpg"
+  },
+  "electrical-maintenance": {
+    "id": "PkHf7BUWbtk",
+    "title": "Electrical repair and maintenance",
+    "alt": "Electrician testing electrical panel with multimeter",
+    "photographer": "Toolmash Expo",
+    "photographerUrl": "https://unsplash.com/@toolmash",
+    "photoUrl": "https://unsplash.com/photos/electrician-testing-electrical-panel-with-multimeter-PkHf7BUWbtk",
+    "license": "Unsplash License",
+    "image": "electrical-maintenance.jpg"
+  },
+  "painting-interior": {
+    "id": "46juD4zY1XA",
+    "title": "Painting & interior finishing",
+    "alt": "four orange, green, blue, and red paint rollers",
+    "photographer": "David Pisnoy",
+    "photographerUrl": "https://unsplash.com/@davidpisnoy",
+    "photoUrl": "https://unsplash.com/photos/four-orange-green-blue-and-red-paint-rollers-46juD4zY1XA",
+    "license": "Unsplash License",
+    "image": "painting-interior.jpg"
+  },
+  "facility-management": {
+    "id": "WE8LyB7YrBM",
+    "title": "Facility management",
+    "alt": "Worker feeding blue material onto conveyor belt",
+    "photographer": "Ari Gardinier",
+    "photographerUrl": "https://unsplash.com/@riptide444",
+    "photoUrl": "https://unsplash.com/photos/worker-feeding-blue-material-onto-conveyor-belt-WE8LyB7YrBM",
+    "license": "Unsplash License",
+    "image": "facility-management.jpg"
+  },
+  "annual-maintenance": {
+    "id": "Jt01DmHeiqM",
+    "title": "Annual maintenance contracts",
+    "alt": "man in red and black jacket wearing black pants and red helmet holding green and black",
+    "photographer": "Антон Дмитриев",
+    "photographerUrl": "https://unsplash.com/@ehmitrich",
+    "photoUrl": "https://unsplash.com/photos/man-in-red-and-black-jacket-wearing-black-pants-and-red-helmet-holding-green-and-black-Jt01DmHeiqM",
+    "license": "Unsplash License",
+    "image": "annual-maintenance.jpg"
+  },
+  "workplace-inspections": {
+    "id": "uhrWK6DnDnU",
+    "title": "Workplace upkeep & inspections",
+    "alt": "Two men wearing reflective vests and hard hats outside",
+    "photographer": "Heng Chiu",
+    "photographerUrl": "https://unsplash.com/@chiuchuuu",
+    "photoUrl": "https://unsplash.com/photos/two-men-wearing-reflective-vests-and-hard-hats-outside-uhrWK6DnDnU",
+    "license": "Unsplash License",
+    "image": "workplace-inspections.jpg"
+  },
+  "custom-woodcraft": {
+    "id": "esJva2IkHVI",
+    "title": "Custom woodcraft",
+    "alt": "A person using a metal chisel to shape a wooden object on a lathe",
+    "photographer": "Javier Balseiro",
+    "photographerUrl": "https://unsplash.com/@javier_balseiro",
+    "photoUrl": "https://unsplash.com/photos/person-shaping-wood-on-a-lathe-esJva2IkHVI",
+    "license": "Unsplash License",
+    "image": "custom-woodcraft.jpg"
+  },
+  "interior-care": {
+    "id": "ayTiJflmgX4",
+    "title": "Interior care",
+    "alt": "A person handing a small plastic cup to another person in a room",
+    "photographer": "The Ridge Ohio",
+    "photographerUrl": "https://unsplash.com/@theridgeohiomedia",
+    "photoUrl": "https://unsplash.com/photos/person-handing-plastic-cup-ayTiJflmgX4",
+    "license": "Unsplash License",
+    "image": "interior-care.jpg"
+  },
+  "residential-support": {
+    "id": "a-65xR_EQ2k",
+    "title": "Residential support",
+    "alt": "A community service center building with brick walls and arched windows in a residential area",
+    "photographer": "jason hu",
+    "photographerUrl": "https://unsplash.com/@hujason",
+    "photoUrl": "https://unsplash.com/photos/community-service-center-building-a-65xR_EQ2k",
+    "license": "Unsplash License",
+    "image": "residential-support.jpg"
+  },
+  "substation-transformer": {
+    "id": "VuR4oHZ3ucc",
+    "title": "Substation & transformer setup",
+    "alt": "A large grey electrical transformer with metal pipes and cables in a substation",
+    "photographer": "American Public Power Association",
+    "photographerUrl": "https://unsplash.com/@publicpowerorg",
+    "photoUrl": "https://unsplash.com/photos/electrical-transformer-in-power-substation-VuR4oHZ3ucc",
+    "license": "Unsplash License",
+    "image": "substation-transformer.jpg"
+  },
+  "high-voltage-wiring": {
+    "id": "q6n8nIrDQHE",
+    "title": "High-voltage wiring",
+    "alt": "black transmission towers under green sky",
+    "photographer": "Fré Sonneveld",
+    "photographerUrl": "https://unsplash.com/@fresonneveld",
+    "photoUrl": "https://unsplash.com/photos/black-transmission-towers-under-green-sky-q6n8nIrDQHE",
+    "license": "Unsplash License",
+    "image": "high-voltage-wiring.jpg"
+  },
+  "panel-assembly": {
+    "id": "rNn_TU8dvoY",
+    "title": "Panel assembly",
+    "alt": "a person working on a solar panel",
+    "photographer": "Markus Spiske",
+    "photographerUrl": "https://unsplash.com/@markusspiske",
+    "photoUrl": "https://unsplash.com/photos/a-person-working-on-a-solar-panel-rNn_TU8dvoY",
+    "license": "Unsplash License",
+    "image": "panel-assembly.jpg"
+  },
+  "cctv-systems": {
+    "id": "oQD9uq4Rd4I",
+    "title": "CCTV systems",
+    "alt": "Two white security cameras mounted on a pole against a clear blue sky",
+    "photographer": "Michał Jakubowski",
+    "photographerUrl": "https://unsplash.com/@jaqbovsky",
+    "photoUrl": "https://unsplash.com/photos/security-cameras-on-pole-against-sky-oQD9uq4Rd4I",
+    "license": "Unsplash License",
+    "image": "cctv-systems.jpg"
+  },
+  "access-control": {
+    "id": "Hd0m_5-OyCw",
+    "title": "Access control",
+    "alt": "black and white wall sconce",
+    "photographer": "Bernard Hermant",
+    "photographerUrl": "https://unsplash.com/@bernardhermant",
+    "photoUrl": "https://unsplash.com/photos/black-and-white-wall-sconce-Hd0m_5-OyCw",
+    "license": "Unsplash License",
+    "image": "access-control.jpg"
+  },
+  "fire-detection-safety": {
+    "id": "PWOV__8cRpw",
+    "title": "Fire detection & safety",
+    "alt": "red fire extinguisher on gray wall",
+    "photographer": "Tak Kei Wong",
+    "photographerUrl": "https://unsplash.com/@kevphotomcr",
+    "photoUrl": "https://unsplash.com/photos/red-fire-extinguisher-on-gray-wall-PWOV__8cRpw",
+    "license": "Unsplash License",
+    "image": "fire-detection-safety.jpg"
+  },
+  "engineering-design": {
+    "id": "hoivM01c-vg",
+    "title": "Engineering design",
+    "alt": "black flat screen computer monitor",
+    "photographer": "ThisisEngineering",
+    "photographerUrl": "https://unsplash.com/@thisisengineering",
+    "photoUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-hoivM01c-vg",
+    "license": "Unsplash License",
+    "image": "engineering-design.jpg"
+  },
+  "automation-systems": {
+    "id": "sz1CHL7Pky0",
+    "title": "Automation systems",
+    "alt": "blue industrial robot arm in factory",
+    "photographer": "Homa Appliances",
+    "photographerUrl": "https://unsplash.com/@homaappliances",
+    "photoUrl": "https://unsplash.com/photos/blue-industrial-robot-arm-in-factory-sz1CHL7Pky0",
+    "license": "Unsplash License",
+    "image": "automation-systems.jpg"
+  },
+  "technical-project-support": {
+    "id": "3QzMBrvCeyQ",
+    "title": "Technical project support",
+    "alt": "people reviewing architectural blueprints on desk",
+    "photographer": "Pedro Miranda",
+    "photographerUrl": "https://unsplash.com/@mirandanef",
+    "photoUrl": "https://unsplash.com/photos/people-reviewing-architectural-blueprints-on-desk-3QzMBrvCeyQ",
+    "license": "Unsplash License",
+    "image": "technical-project-support.jpg"
+  },
+  "websites-ecommerce": {
+    "id": "mlpsHpUUCHY",
+    "title": "Websites, portals & e-commerce",
+    "alt": "a purple background with a basket of items and a target",
+    "photographer": "Growtika",
+    "photographerUrl": "https://unsplash.com/@growtika",
+    "photoUrl": "https://unsplash.com/photos/a-purple-background-with-a-basket-of-items-and-a-target-mlpsHpUUCHY",
+    "license": "Unsplash License",
+    "image": "websites-ecommerce.jpg"
+  },
+  "mobile-applications": {
+    "id": "9e9PD9blAto",
+    "title": "Mobile applications",
+    "alt": "space gray iPhone X",
+    "photographer": "William Hook",
+    "photographerUrl": "https://unsplash.com/@williamtm",
+    "photoUrl": "https://unsplash.com/photos/space-gray-iphone-x-9e9PD9blAto",
+    "license": "Unsplash License",
+    "image": "mobile-applications.jpg"
+  },
+  "custom-erp-crm": {
+    "id": "ZfRXaTHKEu0",
+    "title": "Custom ERP & CRM",
+    "alt": "Three colleagues viewing a business presentation on a large screen",
+    "photographer": "Rodrigo Rodrigues | WOLF Λ R T",
+    "photographerUrl": "https://unsplash.com/@wolfart32",
+    "photoUrl": "https://unsplash.com/photos/three-colleagues-viewing-a-business-presentation-on-a-large-screen-ZfRXaTHKEu0",
+    "license": "Unsplash License",
+    "image": "custom-erp-crm.jpg"
+  },
+  "network-server": {
+    "id": "PSpf_XgOM5w",
+    "title": "Network & server setup",
+    "alt": "a bunch of blue wires connected to each other",
+    "photographer": "Scott Rodgerson",
+    "photographerUrl": "https://unsplash.com/@scottrodgerson",
+    "photoUrl": "https://unsplash.com/photos/a-bunch-of-blue-wires-connected-to-each-other-PSpf_XgOM5w",
+    "license": "Unsplash License",
+    "image": "network-server.jpg"
+  },
+  "cloud-infrastructure": {
+    "id": "Am6pBe2FpJw",
+    "title": "Cloud infrastructure",
+    "alt": "3D render of cloud computing concept",
+    "photographer": "Growtika",
+    "photographerUrl": "https://unsplash.com/@growtika",
+    "photoUrl": "https://unsplash.com/photos/3d-render-of-cloud-computing-concept-Am6pBe2FpJw",
+    "license": "Unsplash License",
+    "image": "cloud-infrastructure.jpg"
+  },
+  "it-support-maintenance": {
+    "id": "sMKUYIasyDM",
+    "title": "IT support & maintenance",
+    "alt": "A person installing a graphics card into a computer case with a cooling fan",
+    "photographer": "JESHOOTS.COM",
+    "photographerUrl": "https://unsplash.com/@jeshoots",
+    "photoUrl": "https://unsplash.com/photos/person-installing-graphics-card-in-computer-sMKUYIasyDM",
+    "license": "Unsplash License",
+    "image": "it-support-maintenance.jpg"
+  },
+  "ai-integration": {
+    "id": "FHgWFzDDAOs",
+    "title": "AI integration",
+    "alt": "robot and human hands reaching toward ai text",
+    "photographer": "Igor Omilaev",
+    "photographerUrl": "https://unsplash.com/@omilaev",
+    "photoUrl": "https://unsplash.com/photos/robot-and-human-hands-reaching-toward-ai-text-FHgWFzDDAOs",
+    "license": "Unsplash License",
+    "image": "ai-integration.jpg"
+  },
+  "workflow-automation": {
+    "id": "mx9F9ptC5RA",
+    "title": "Workflow automation",
+    "alt": "Restaurant worker uses a touch screen in a professional kitchen",
+    "photographer": "SpotOn",
+    "photographerUrl": "https://unsplash.com/@spotonpos",
+    "photoUrl": "https://unsplash.com/photos/restaurant-worker-uses-a-touch-screen-in-a-professional-kitchen-mx9F9ptC5RA",
+    "license": "Unsplash License",
+    "image": "workflow-automation.jpg"
+  },
+  "smart-business-tools": {
+    "id": "AEtGsaXFYmY",
+    "title": "Smart business tools",
+    "alt": "Linkedin logo displayed on a laptop screen",
+    "photographer": "Zulfugar Karimov",
+    "photographerUrl": "https://unsplash.com/@zulfugarkarimov",
+    "photoUrl": "https://unsplash.com/photos/linkedin-logo-displayed-on-a-laptop-screen-AEtGsaXFYmY",
+    "license": "Unsplash License",
+    "image": "smart-business-tools.jpg"
+  },
+  "brand-identity": {
+    "id": "rcsEG_ZWWwg",
+    "title": "Brand identity",
+    "alt": "Reflective dark surface with 'lituta graphics' on a blue stripe",
+    "photographer": "Назарій Ковальов",
+    "photographerUrl": "https://unsplash.com/@nazariykovalov",
+    "photoUrl": "https://unsplash.com/photos/reflective-dark-surface-with-lituta-graphics-on-a-blue-stripe-rcsEG_ZWWwg",
+    "license": "Unsplash License",
+    "image": "brand-identity.jpg"
+  },
+  "ui-ux-design": {
+    "id": "qC2n6RQU4Vw",
+    "title": "UI / UX design",
+    "alt": "person writing on white paper",
+    "photographer": "UX Indonesia",
+    "photographerUrl": "https://unsplash.com/@uxindo",
+    "photoUrl": "https://unsplash.com/photos/person-writing-on-white-paper-qC2n6RQU4Vw",
+    "license": "Unsplash License",
+    "image": "ui-ux-design.jpg"
+  },
+  "creative-direction": {
+    "id": "Q_6BS8IN0J8",
+    "title": "Creative direction",
+    "alt": "creative decor",
+    "photographer": "Nikhil Mitra",
+    "photographerUrl": "https://unsplash.com/@nikhilmitra",
+    "photoUrl": "https://unsplash.com/photos/creative-decor-Q_6BS8IN0J8",
+    "license": "Unsplash License",
+    "image": "creative-direction.jpg"
+  },
+  "performance-marketing": {
+    "id": "yktK2qaiVHI",
+    "title": "Performance marketing",
+    "alt": "white printing paper with Marketing Strategy text",
+    "photographer": "Campaign Creators",
+    "photographerUrl": "https://unsplash.com/@campaign_creators",
+    "photoUrl": "https://unsplash.com/photos/white-printing-paper-with-marketing-strategy-text-yktK2qaiVHI",
+    "license": "Unsplash License",
+    "image": "performance-marketing.jpg"
+  },
+  "search-engine-optimization": {
+    "id": "shr_Xn8S8QU",
+    "title": "Search engine optimization",
+    "alt": "monitor screengrab",
+    "photographer": "Stephen Phillips - Hostreviews.co.uk",
+    "photographerUrl": "https://unsplash.com/@hostreviews",
+    "photoUrl": "https://unsplash.com/photos/monitor-screengrab-shr_Xn8S8QU",
+    "license": "Unsplash License",
+    "image": "search-engine-optimization.jpg"
+  },
+  "social-media-management": {
+    "id": "0cpyFsSUiSc",
+    "title": "Social media management",
+    "alt": "A person holding a smart phone with social media on the screen",
+    "photographer": "Berke Citak",
+    "photographerUrl": "https://unsplash.com/@berctk",
+    "photoUrl": "https://unsplash.com/photos/a-person-holding-a-smart-phone-with-social-media-on-the-screen-0cpyFsSUiSc",
+    "license": "Unsplash License",
+    "image": "social-media-management.jpg"
+  },
+  "video-animation": {
+    "id": "qJgW5ewKCO8",
+    "title": "Video & animation",
+    "alt": "person using MacBook pro turned on",
+    "photographer": "Matthew Kwong",
+    "photographerUrl": "https://unsplash.com/@mattykwong1",
+    "photoUrl": "https://unsplash.com/photos/person-using-macbook-pro-turned-on-qJgW5ewKCO8",
+    "license": "Unsplash License",
+    "image": "video-animation.jpg"
+  },
+  "photography": {
+    "id": "2b6K4uy0Hbc",
+    "title": "Photography",
+    "alt": "person holding black dslr camera",
+    "photographer": "BAILEY MAHON",
+    "photographerUrl": "https://unsplash.com/@baileymahon",
+    "photoUrl": "https://unsplash.com/photos/person-holding-black-dslr-camera-2b6K4uy0Hbc",
+    "license": "Unsplash License",
+    "image": "photography.jpg"
+  },
+  "social-content": {
+    "id": "HBkpnDVc_Ic",
+    "title": "Social content",
+    "alt": "a group of different social media logos",
+    "photographer": "Mariia Berezovsky",
+    "photographerUrl": "https://unsplash.com/@mariiaberezovsky",
+    "photoUrl": "https://unsplash.com/photos/a-group-of-different-social-media-logos-HBkpnDVc_Ic",
+    "license": "Unsplash License",
+    "image": "social-content.jpg"
+  },
+  "integrated-service-packages": {
+    "id": "GEONQEnR_3A",
+    "title": "Integrated service packages",
+    "alt": "a purple background with a black and blue circle surrounded by blue and green cubes",
+    "photographer": "Deng Xiang",
+    "photographerUrl": "https://unsplash.com/@dengxiangs",
+    "photoUrl": "https://unsplash.com/photos/a-purple-background-with-a-black-and-blue-circle-surrounded-by-blue-and-green-cubes-GEONQEnR_3A",
+    "license": "Unsplash License",
+    "image": "integrated-service-packages.jpg"
+  },
+  "dedicated-technical-support": {
+    "id": "wnpf3Q5pkXA",
+    "title": "Dedicated technical support",
+    "alt": "A smiling woman wearing a headset at a computer",
+    "photographer": "BaljkanN4 📸",
+    "photographerUrl": "https://unsplash.com/@baljkann4",
+    "photoUrl": "https://unsplash.com/photos/a-smiling-woman-wearing-a-headset-at-a-computer-wnpf3Q5pkXA",
+    "license": "Unsplash License",
+    "image": "dedicated-technical-support.jpg"
+  },
+  "project-management": {
+    "id": "5aiRb5f464A",
+    "title": "Project management",
+    "alt": "sticky notes on corkboard",
+    "photographer": "Jo Szczepanska",
+    "photographerUrl": "https://unsplash.com/@joszczepanska",
+    "photoUrl": "https://unsplash.com/photos/sticky-notes-on-corkboard-5aiRb5f464A",
+    "license": "Unsplash License",
+    "image": "project-management.jpg"
+  },
+  "institutional-facility-management": {
+    "id": "Xa8lJcDSecY",
+    "title": "Institutional facility management",
+    "alt": "A group of men sitting around a white table",
+    "photographer": "Annie Spratt",
+    "photographerUrl": "https://unsplash.com/@anniespratt",
+    "photoUrl": "https://unsplash.com/photos/a-group-of-men-sitting-around-a-white-table-Xa8lJcDSecY",
+    "license": "Unsplash License",
+    "image": "institutional-facility-management.jpg"
+  },
+  "institutional-annual-maintenance": {
+    "id": "UZUzvJEvKnI",
+    "title": "Annual maintenance",
+    "alt": "mechanic working on car engine",
+    "photographer": "Sten Rademaker",
+    "photographerUrl": "https://unsplash.com/@stenrademaker",
+    "photoUrl": "https://unsplash.com/photos/mechanic-working-on-car-engine-UZUzvJEvKnI",
+    "license": "Unsplash License",
+    "image": "institutional-annual-maintenance.jpg"
+  },
+  "multi-site-coordination": {
+    "id": "EwVWnl4Z4Wo",
+    "title": "Multi-site service coordination",
+    "alt": "Hands connecting colorful puzzle pieces together",
+    "photographer": "Alan Aprilio",
+    "photographerUrl": "https://unsplash.com/@alanaprilio",
+    "photoUrl": "https://unsplash.com/photos/hands-connecting-colorful-puzzle-pieces-together-EwVWnl4Z4Wo",
+    "license": "Unsplash License",
+    "image": "multi-site-coordination.jpg"
+  },
+  "corporate-service-plans": {
+    "id": "cW4lLTavU80",
+    "title": "Corporate service plans",
+    "alt": "men and women having a meeting",
+    "photographer": "Smartworks Coworking",
+    "photographerUrl": "https://unsplash.com/@smartworkscoworking",
+    "photoUrl": "https://unsplash.com/photos/men-and-women-having-a-meeting-cW4lLTavU80",
+    "license": "Unsplash License",
+    "image": "corporate-service-plans.jpg"
+  },
+  "b2b-technology-solutions": {
+    "id": "Vt3tXSbGB0s",
+    "title": "B2B technology solutions",
+    "alt": "An electronic device sitting on top of a table",
+    "photographer": "SumUp",
+    "photographerUrl": "https://unsplash.com/@sumup",
+    "photoUrl": "https://unsplash.com/photos/an-electronic-device-sitting-on-top-of-a-table-Vt3tXSbGB0s",
+    "license": "Unsplash License",
+    "image": "b2b-technology-solutions.jpg"
+  },
+  "long-term-operations-support": {
+    "id": "mHusyBu4bxM",
+    "title": "Long-term operations support",
+    "alt": "Two women wearing headsets in a bright office workspace",
+    "photographer": "Charanjeet Dhiman",
+    "photographerUrl": "https://unsplash.com/@charanjeet_dhiman",
+    "photoUrl": "https://unsplash.com/photos/women-wearing-headsets-in-workspace-mHusyBu4bxM",
+    "license": "Unsplash License",
+    "image": "long-term-operations-support.jpg"
+  }
+}

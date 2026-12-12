@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
-import { getHomeHref, services } from './serviceCatalog';
+import { getHomeHref, getTopicHref, services } from './serviceCatalog';
+import TopicPhoto from './TopicPhoto';
 
 export default function ServiceDetail({ service }) {
   useEffect(() => {
@@ -27,9 +28,14 @@ export default function ServiceDetail({ service }) {
             <div className="service-topic-grid">
               {group.topics.map((topic) => (
                 <article className="service-topic" id={`topic-${topic.slug}`} key={topic.slug}>
-                  <span className="service-topic-mark" aria-hidden="true" />
-                  <h3>{topic.title}</h3>
-                  <p>{topic.description}</p>
+                  <a className="service-topic-link" href={getTopicHref(topic)}>
+                    <TopicPhoto topic={topic} />
+                    <div className="service-topic-copy">
+                      <span className="service-topic-mark" aria-hidden="true" />
+                      <h3>{topic.title}</h3>
+                      <p>{topic.description}</p>
+                    </div>
+                  </a>
                 </article>
               ))}
             </div>
