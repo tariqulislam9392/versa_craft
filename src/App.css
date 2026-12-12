@@ -3699,7 +3699,7 @@ body {
 
 .team-card-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 360px));
+    grid-template-columns: repeat(4, minmax(0, 300px));
     gap: 20px;
     justify-content: center;
 }

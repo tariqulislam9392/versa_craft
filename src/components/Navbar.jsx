@@ -3,6 +3,7 @@ import { ArrowRight, ArrowUpRight, ChevronDown, Mail, Menu, MessageCircle, UserR
 import logo from '../assets/vcl-symbol-transparent.png';
 import basidAliPhoto from '../assets/team/basid-ali.png';
 import hmRubelMiahPhoto from '../assets/team/hm-rubel-miah.png';
+import mdNaimHossainPhoto from '../assets/team/md-naim-hossain.png';
 import { getHomeHref, getServiceHref, services } from './serviceCatalog';
 
 const serviceCategories = services;
@@ -151,6 +152,12 @@ export default function Navbar() {
               <img className="team-member-photo" src={hmRubelMiahPhoto} alt="H M Rubel Miah" />
               <h3>H M Rubel Miah</h3>
               <p className="team-member-role">Chief Operating Officer</p>
+            </article>
+            <article className="team-template-card">
+              <img className="team-member-photo" src={mdNaimHossainPhoto} alt="Md Naim Hossain" />
+              <h3>Md Naim Hossain</h3>
+              <p className="team-member-role">Engineer</p>
+              <p className="team-member-department">Architecture Design and Planning Department</p>
             </article>
             <article className="team-template-card">
               <img className="team-member-photo" src={basidAliPhoto} alt="Basid Ali" />
