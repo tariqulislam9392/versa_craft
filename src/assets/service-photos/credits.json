@@ -458,5 +458,105 @@
     "photoUrl": "https://unsplash.com/photos/women-wearing-headsets-in-workspace-mHusyBu4bxM",
     "license": "Unsplash License",
     "image": "long-term-operations-support.jpg"
+  },
+  "deep-cleaning-sanitization": {
+    "id": "-dc38HdQR1M",
+    "title": "Deep cleaning & sanitization",
+    "alt": "A person in yellow gloves and blue gloves cleaning a floor",
+    "photographer": "PuroClean of Fort Worth",
+    "photographerUrl": "https://unsplash.com/@purocleanoffortworth",
+    "photoUrl": "https://unsplash.com/photos/a-person-in-yellow-gloves-and-blue-gloves-cleaning-a-floor--dc38HdQR1M",
+    "license": "Unsplash License",
+    "image": "deep-cleaning-sanitization.jpg"
+  },
+  "pest-control": {
+    "id": "UjGSnzfDUl8",
+    "title": "Pest control & prevention",
+    "alt": "a man with a vacuum in front of a house",
+    "photographer": "Pro Pest Control Canberra",
+    "photographerUrl": "https://unsplash.com/@propestcanberra",
+    "photoUrl": "https://unsplash.com/photos/a-man-with-a-vacuum-in-front-of-a-house-UjGSnzfDUl8",
+    "license": "Unsplash License",
+    "image": "pest-control.jpg"
+  },
+  "generator-ups-systems": {
+    "id": "lVZjvw-u9V8",
+    "title": "Generator & UPS backup systems",
+    "alt": "server room aisle with metal equipment racks",
+    "photographer": "İsmail Enes Ayhan",
+    "photographerUrl": "https://unsplash.com/@ismailenesayhan",
+    "photoUrl": "https://unsplash.com/photos/server-room-aisle-with-metal-equipment-racks-lVZjvw-u9V8",
+    "license": "Unsplash License",
+    "image": "generator-ups-systems.jpg"
+  },
+  "solar-power-systems": {
+    "id": "Q8V1EEvnJgk",
+    "title": "Solar power system installation",
+    "alt": "a man on a roof",
+    "photographer": "Raze Solar",
+    "photographerUrl": "https://unsplash.com/@razesolar",
+    "photoUrl": "https://unsplash.com/photos/a-man-on-a-roof-Q8V1EEvnJgk",
+    "license": "Unsplash License",
+    "image": "solar-power-systems.jpg"
+  },
+  "cybersecurity-data-protection": {
+    "id": "mT7lXZPjk7U",
+    "title": "Cybersecurity & data protection",
+    "alt": "red padlock on black computer keyboard",
+    "photographer": "FlyD",
+    "photographerUrl": "https://unsplash.com/@flyd2069",
+    "photoUrl": "https://unsplash.com/photos/red-padlock-on-black-computer-keyboard-mT7lXZPjk7U",
+    "license": "Unsplash License",
+    "image": "cybersecurity-data-protection.jpg"
+  },
+  "data-analytics-reporting": {
+    "id": "-WXQm_NTK0U",
+    "title": "Data analytics & reporting",
+    "alt": "graphical user interface",
+    "photographer": "Deng Xiang",
+    "photographerUrl": "https://unsplash.com/@dengxiangs",
+    "photoUrl": "https://unsplash.com/photos/graphical-user-interface--WXQm_NTK0U",
+    "license": "Unsplash License",
+    "image": "data-analytics-reporting.jpg"
+  },
+  "email-marketing-campaigns": {
+    "id": "LPZy4da9aRo",
+    "title": "Email marketing campaigns",
+    "alt": "closeup of mail app icon on phone",
+    "photographer": "Brett Jordan",
+    "photographerUrl": "https://unsplash.com/@brett_jordan",
+    "photoUrl": "https://unsplash.com/photos/closeup-of-mail-app-icon-on-phone-LPZy4da9aRo",
+    "license": "Unsplash License",
+    "image": "email-marketing-campaigns.jpg"
+  },
+  "copywriting-content-writing": {
+    "id": "s9CC2SKySJM",
+    "title": "Copywriting & content writing",
+    "alt": "person writing on brown wooden table near white ceramic mug",
+    "photographer": "Unseen Studio",
+    "photographerUrl": "https://unsplash.com/@uns__nstudio",
+    "photoUrl": "https://unsplash.com/photos/person-writing-on-brown-wooden-table-near-white-ceramic-mug-s9CC2SKySJM",
+    "license": "Unsplash License",
+    "image": "copywriting-content-writing.jpg"
+  },
+  "procurement-vendor-management": {
+    "id": "n95VMLxqM2I",
+    "title": "Procurement & vendor coordination",
+    "alt": "two people shaking hands",
+    "photographer": "Cytonn Photography",
+    "photographerUrl": "https://unsplash.com/@cytonn_photography",
+    "photoUrl": "https://unsplash.com/photos/two-people-shaking-hands-n95VMLxqM2I",
+    "license": "Unsplash License",
+    "image": "procurement-vendor-management.jpg"
+  },
+  "workforce-training": {
+    "id": "Uz8THWPXwhI",
+    "title": "Workforce training & service onboarding",
+    "alt": "people sitting at the table looking to another person standing in front of them",
+    "photographer": "Smartworks Coworking",
+    "photographerUrl": "https://unsplash.com/@smartworkscoworking",
+    "photoUrl": "https://unsplash.com/photos/people-sitting-at-the-table-looking-to-another-person-standing-in-front-of-them-Uz8THWPXwhI",
+    "license": "Unsplash License",
+    "image": "workforce-training.jpg"
   }
 }

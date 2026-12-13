@@ -44,7 +44,10 @@ export default function TopicDetail({ service, group, topic }) {
             {relatedTopics.map((item) => (
               <a className="topic-related-card" href={getTopicHref(item)} key={item.slug}>
                 <TopicPhoto topic={item} />
-                <span>{item.title}<ArrowUpRight size={15} /></span>
+                <div className="topic-related-copy">
+                  <span className="topic-related-title">{item.title}<ArrowUpRight size={15} /></span>
+                  <p>{item.description}</p>
+                </div>
               </a>
             ))}
           </div>
