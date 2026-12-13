@@ -47,7 +47,7 @@
 }
 
 .nav-links>a {
-    font-size: 17px;
+    font-size: 15px;
     font-weight: 600;
     color: #c6ccda;
     transition: color .2s
@@ -67,7 +67,7 @@
     color: #111827;
     border-radius: 12px;
     padding: 13px 20px;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     transition: background .2s, transform .2s, box-shadow .2s;
     box-shadow: 0 5px 18px #d8ff0020
@@ -81,12 +81,12 @@
 }
 
 .nav-cta {
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
 }
 
 .mobile-login {
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
 }
 
@@ -248,7 +248,7 @@
 
 .map-tooltip span {
     color: #9cb9f4;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     letter-spacing: 1px
 }
@@ -260,7 +260,7 @@
 .map-tooltip small {
     color: #c1cdef;
     max-width: 216px;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.45;
     white-space: normal;
 }
@@ -270,7 +270,7 @@
     right: 20px;
     bottom: 12px;
     color: #bbc9ed;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     letter-spacing: 1px
 }
@@ -320,7 +320,7 @@
     align-items: center;
     gap: 9px;
     color: #626c7d;
-    font: 700 17px 'DM Sans', sans-serif;
+    font: 700 16px 'DM Sans', sans-serif;
     letter-spacing: 1.6px;
     text-transform: uppercase
 }
@@ -341,7 +341,7 @@
 .section-heading h2,
 .about h2,
 .contact-copy h2 {
-    font: 800 clamp(60px, 8vw, 112px)/.93 Manrope, sans-serif;
+    font: 800 clamp(59px, 7.92vw, 111px)/.93 Manrope, sans-serif;
     letter-spacing: -.075em;
     color: var(--navy);
     margin: 31px 0 21px;
@@ -359,7 +359,7 @@
 .hero-subtitle {
     margin: 0;
     color: #e4efff;
-    font: 500 clamp(19px, 2.2vw, 28px)/1.25 Manrope, sans-serif;
+    font: 500 clamp(18px, 2.178vw, 27px)/1.25 Manrope, sans-serif;
     letter-spacing: .03em;
     text-transform: uppercase
 }
@@ -368,7 +368,7 @@
     max-width: 455px;
     margin: 18px 0 0;
     color: #b9c9e2;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.8
 }
 
@@ -387,7 +387,7 @@
     border-radius: 3px;
     background: var(--navy);
     color: #fff;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     transition: background .2s, transform .2s
 }
@@ -406,7 +406,7 @@
     align-items: center;
     gap: 8px;
     color: var(--navy);
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     transition: color .2s
 }
@@ -436,7 +436,7 @@
 
 .hero-prepared span {
     color: #b2c4df;
-    font-size: 17px;
+    font-size: 16px;
     letter-spacing: 1.3px
 }
 
@@ -463,7 +463,7 @@
     display: grid;
     place-items: center;
     color: #e9eaf0;
-    font: 800 310px/.8 Manrope, sans-serif;
+    font: 800 309px/.8 Manrope, sans-serif;
     letter-spacing: -.12em;
     opacity: .8;
     z-index: -1;
@@ -557,7 +557,7 @@
     border: 1px solid #e9e8e4;
     box-shadow: 0 10px 30px #1a2c5410;
     color: #263862;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.5
 }
 
@@ -583,7 +583,7 @@
     justify-content: space-between;
     align-items: center;
     color: #b2c1d7;
-    font-size: 17px;
+    font-size: 16px;
     letter-spacing: 1.3px
 }
 
@@ -610,7 +610,7 @@
 
 .section-heading h2,
 .about h2 {
-    font-size: clamp(43px, 5vw, 65px);
+    font-size: clamp(42px, 4.95vw, 64px);
     line-height: 1.02;
     letter-spacing: -.065em;
     text-transform: none;
@@ -631,7 +631,7 @@
     max-width: 350px;
     margin: 0 0 5px;
     color: #677180;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.8
 }
 
@@ -645,7 +645,7 @@
 
 .section-index {
     color: #969ba3;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     letter-spacing: 1.25px
 }
@@ -672,7 +672,7 @@
 .about-story p {
     margin: 0 0 15px;
     color: #566171;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.9
 }
 
@@ -718,7 +718,7 @@
 .value-card p {
     margin: 0;
     color: #6c7480;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.7
 }
 
@@ -784,7 +784,7 @@
     justify-content: space-between;
     align-items: center;
     color: #9ba1aa;
-    font-size: 17px;
+    font-size: 16px;
     letter-spacing: 1px
 }
 
@@ -808,7 +808,7 @@
     max-width: 300px;
     margin: 0;
     color: #6c7480;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.75
 }
 
@@ -829,7 +829,7 @@
 
 .support-strip p {
     margin: 0 auto 0 0;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.6;
     color: #e3e7ef
 }
@@ -843,7 +843,7 @@
     align-items: center;
     gap: 6px;
     white-space: nowrap;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     color: #f5d36b
 }
@@ -887,7 +887,7 @@
     align-items: center;
     justify-content: space-between;
     color: #9a9ea5;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     letter-spacing: 1.1px
 }
@@ -906,7 +906,7 @@
     max-width: 250px;
     margin: 20px 0 9px;
     color: var(--navy);
-    font: 700 18px/1.25 Manrope, sans-serif;
+    font: 700 17px/1.25 Manrope, sans-serif;
     letter-spacing: -.035em
 }
 
@@ -914,7 +914,7 @@
     min-height: 48px;
     margin: 0;
     color: #697280;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.7
 }
 
@@ -932,7 +932,7 @@
     align-items: flex-start;
     gap: 8px;
     color: #596271;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.5
 }
 
@@ -960,7 +960,7 @@
     padding: 14px 16px;
     background: #f4f4f0;
     color: #5b6472;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.6
 }
 
@@ -1025,7 +1025,7 @@
 .industry-card p {
     margin: 0;
     color: #68717e;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.7
 }
 
@@ -1075,7 +1075,7 @@
 .advantage-item p {
     margin: 0;
     color: #6a7380;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.6
 }
 
@@ -1091,7 +1091,7 @@
 
 .process-panel h3 {
     margin: 14px 0 24px;
-    font: 700 28px/1.1 Manrope, sans-serif;
+    font: 700 27px/1.1 Manrope, sans-serif;
     letter-spacing: -.05em
 }
 
@@ -1111,7 +1111,7 @@
 .process-number {
     padding-top: 5px;
     color: #b6c0d7;
-    font-size: 17px;
+    font-size: 16px;
     letter-spacing: 1px
 }
 
@@ -1133,7 +1133,7 @@
 .process-step p {
     margin: 0;
     color: #d2d8e7;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.55
 }
 
@@ -1164,7 +1164,7 @@
 .compliance-band p {
     margin: 5px 0 0;
     color: #66707d;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.6
 }
 
@@ -1174,7 +1174,7 @@
     gap: 5px;
     white-space: nowrap;
     color: #8b6615;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700
 }
 
@@ -1198,7 +1198,7 @@
 .partner-intro h2 {
     margin: 13px 0 15px;
     color: var(--navy);
-    font: 700 25px/1.12 Manrope, sans-serif;
+    font: 700 24px/1.12 Manrope, sans-serif;
     letter-spacing: -.05em
 }
 
@@ -1207,7 +1207,7 @@
     align-items: center;
     gap: 6px;
     color: #8c6719;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700
 }
 
@@ -1260,7 +1260,7 @@
 
 .partner-logo-name {
     color: #35415d;
-    font: 700 17px/1.35 Manrope, sans-serif;
+    font: 700 16px/1.35 Manrope, sans-serif;
     text-align: center
 }
 
@@ -1275,7 +1275,7 @@
     right: max(34px, calc((100vw - 1172px)/2));
     bottom: 19px;
     color: #9298a2;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     letter-spacing: 1.3px
 }
@@ -1307,7 +1307,7 @@
 }
 
 .contact-copy h2 {
-    font-size: clamp(51px, 6vw, 76px);
+    font-size: clamp(50px, 5.94vw, 75px);
     color: #fff;
     text-transform: none;
     letter-spacing: -.07em;
@@ -1321,7 +1321,7 @@
 .contact-copy>p {
     max-width: 380px;
     color: #c9d0df;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.8;
     margin: 0 0 24px
 }
@@ -1353,14 +1353,14 @@
 
 .contact-item span {
     color: #d8c677;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     letter-spacing: 1.2px
 }
 
 .contact-item b {
     color: #f6f7fa;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.55;
     font-weight: 600
 }
@@ -1380,7 +1380,7 @@
     grid-column: 1/-1;
     margin: 13px 0 0;
     color: #aeb8cd;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.6
 }
 
@@ -1404,7 +1404,7 @@
 .footer-brand-column p {
     margin: 13px 0 0;
     color: #c2cadd;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.8
 }
 
@@ -1414,7 +1414,7 @@
     gap: 8px;
     margin-top: 12px;
     color: #b8c9c1;
-    font-size: 17px;
+    font-size: 16px;
     font-style: normal;
     line-height: 1.65;
 }
@@ -1465,13 +1465,13 @@
 .footer-group h3 {
     margin: 3px 0 7px;
     color: #e9cb63;
-    font: 700 17px Manrope, sans-serif;
+    font: 700 16px Manrope, sans-serif;
     letter-spacing: .4px
 }
 
 .footer-group a {
     color: #c6cede;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.5;
     transition: color .2s
 }
@@ -1593,7 +1593,7 @@
     .map-caption {
         right: 13px;
         bottom: 8px;
-        font-size: 17px;
+        font-size: 16px;
         letter-spacing: .6px
     }
 
@@ -1668,17 +1668,17 @@
     }
 
     .hero h1 {
-        font-size: clamp(57px, 15vw, 88px);
+        font-size: clamp(56px, 14.85vw, 87px);
         margin: 26px 0 16px
     }
 
     .hero-subtitle {
-        font-size: 17px;
+        font-size: 16px;
         max-width: 320px
     }
 
     .hero-description {
-        font-size: 17px;
+        font-size: 16px;
         max-width: 440px
     }
 
@@ -1727,7 +1727,7 @@
         bottom: 20px;
         left: 24px;
         right: 24px;
-        font-size: 17px;
+        font-size: 16px;
         letter-spacing: .8px
     }
 
@@ -1821,7 +1821,7 @@
     }
 
     .pillar-card h3 {
-        font-size: 17px;
+        font-size: 16px;
         margin: 19px 0 7px
     }
 
@@ -2152,7 +2152,7 @@
     gap: 5px;
     margin-top: 10px;
     color: #8b6615;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700
 }
 
@@ -2169,7 +2169,7 @@
 
 .compliance-points span {
     color: #9a711d;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     letter-spacing: 1px
 }
@@ -2177,7 +2177,7 @@
 .compliance-points p {
     margin: 6px 0 0;
     color: #66707d;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.55
 }
 
@@ -2760,7 +2760,7 @@ body {
 
 .hero-art-logo>span {
     color: #f2f7f4;
-    font: 800 22px/1.05 Manrope, sans-serif;
+    font: 800 21px/1.05 Manrope, sans-serif;
     letter-spacing: -.04em
 }
 
@@ -2768,7 +2768,7 @@ body {
     display: block;
     margin-top: 4px;
     color: #a8c1b5;
-    font: 700 17px/1 'DM Sans', sans-serif;
+    font: 700 16px/1 'DM Sans', sans-serif;
     letter-spacing: 3px;
     text-transform: uppercase
 }
@@ -2785,7 +2785,7 @@ body {
     }
 
     .hero-art-logo small {
-        font-size: 17px;
+        font-size: 16px;
         letter-spacing: 2.5px
     }
 }
@@ -2880,7 +2880,7 @@ body {
 
 .brand-name {
     color: #edf5f1;
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 750;
     letter-spacing: .1px;
     white-space: nowrap
@@ -2890,7 +2890,7 @@ body {
     display: block;
     margin-top: 2px;
     color: #aebfb7;
-    font-size: 17px;
+    font-size: 15px;
     font-weight: 650;
     letter-spacing: 3px;
     text-transform: uppercase
@@ -2907,11 +2907,11 @@ body {
     }
 
     .brand-name {
-        font-size: 17px
+        font-size: 16px
     }
 
     .brand-name small {
-        font-size: 17px;
+        font-size: 15px;
         letter-spacing: 2.6px
     }
 
@@ -2983,7 +2983,7 @@ body {
     border-radius: 28px 28px 0 0;
     background: var(--card-bg);
     color: var(--card-ink);
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 800;
     letter-spacing: 1.8px;
     content: "SERVICE 01"
@@ -3032,7 +3032,7 @@ body {
 }
 
 .service-card .card-top>span:first-child {
-    font-size: 17px;
+    font-size: 16px;
     letter-spacing: 1.6px
 }
 
@@ -3062,7 +3062,7 @@ body {
     margin: 0 36px 10px 0;
     max-width: none;
     color: var(--card-ink);
-    font-size: clamp(23px, 2.3vw, 34px);
+    font-size: clamp(22px, 2.277vw, 33px);
     line-height: 1.16;
     letter-spacing: -.04em
 }
@@ -3242,7 +3242,7 @@ body {
     }
 
     .service-card .card-top>span:first-child {
-        font-size: 17px;
+        font-size: 16px;
         letter-spacing: .8px
     }
 
@@ -3257,12 +3257,12 @@ body {
     }
 
     .service-card h3 {
-        font-size: 18px;
+        font-size: 17px;
         margin-right: 19px
     }
 
     .service-card>p {
-        font-size: 17px;
+        font-size: 16px;
         margin-right: 0
     }
 
@@ -3508,7 +3508,7 @@ body {
     background: transparent;
     color: #c1d0ca;
     font-family: inherit;
-    font-size: 17px;
+    font-size: 15px;
     font-weight: 600;
     line-height: 1.3;
     cursor: pointer;
@@ -3567,7 +3567,7 @@ body {
     color: #c1d0ca;
     text-align: left;
     font-family: inherit;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 600;
     line-height: 1.4;
     cursor: pointer;
@@ -3619,7 +3619,7 @@ body {
 .mega-group h2 {
     margin: 0 0 14px;
     color: #ecf8f3;
-    font: 700 17px/1.35 Manrope, sans-serif;
+    font: 700 16px/1.35 Manrope, sans-serif;
 }
 
 .mega-group ul {
@@ -3636,7 +3636,7 @@ body {
     justify-content: space-between;
     gap: 8px;
     color: #b1c4bb;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.5;
     transition: color .18s;
 }
@@ -3665,7 +3665,7 @@ body {
     margin-top: 22px;
     border-top: 1px solid #8cf5d325;
     color: #9eb4aa;
-    font-size: 17px;
+    font-size: 16px;
 }
 
 .mega-footer a {
@@ -3702,7 +3702,7 @@ body {
 
 .team-menu-heading .eyebrow {
     color: #389bd8;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     letter-spacing: 1.4px;
 }
@@ -3710,7 +3710,7 @@ body {
 .team-menu-heading h2 {
     margin: 8px 0 0;
     color: #202b34;
-    font: 700 clamp(20px, 2.4vw, 28px)/1.25 Manrope, sans-serif;
+    font: 700 clamp(19px, 2.376vw, 27px)/1.25 Manrope, sans-serif;
 }
 
 .team-card-grid {
@@ -3755,13 +3755,13 @@ body {
 .team-template-card h3 {
     margin: 0;
     color: #28323a;
-    font: 700 17px/1.35 Manrope, sans-serif;
+    font: 700 16px/1.35 Manrope, sans-serif;
 }
 
 .team-member-role {
     margin: 9px 0 0;
     color: #3499d7;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     letter-spacing: .3px;
     text-transform: uppercase;
@@ -3770,7 +3770,7 @@ body {
 .team-member-department {
     margin: 16px 0;
     color: #89939b;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.6;
 }
 
@@ -3862,7 +3862,7 @@ body {
     .mega-category {
         min-height: 44px;
         padding: 8px 9px;
-        font-size: 17px;
+        font-size: 16px;
     }
 
     .mega-category svg {
@@ -3884,7 +3884,7 @@ body {
     .mega-mobile-heading h2 {
         margin: 0;
         color: #ecf8f3;
-        font: 700 17px/1.3 Manrope, sans-serif;
+        font: 700 16px/1.3 Manrope, sans-serif;
     }
 
     .mega-groups {
@@ -3934,7 +3934,7 @@ body {
 
 .footer-logo strong {
     color: #edf5f1;
-    font: 750 20px/1.15 Manrope, sans-serif;
+    font: 750 19px/1.15 Manrope, sans-serif;
     letter-spacing: -.035em;
 }
 
@@ -3945,7 +3945,7 @@ body {
 
 .footer-logo small {
     color: #b8c9c1;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 650;
     letter-spacing: 1.35px;
     text-transform: uppercase;
@@ -3958,7 +3958,7 @@ body {
     }
 
     .footer-logo strong {
-        font-size: 18px;
+        font-size: 17px;
     }
 }
 
@@ -4027,7 +4027,7 @@ body {
     max-width: none;
     margin: 0 0 10px;
     color: #f0f4f8;
-    font: 700 18px/1.3 Manrope, sans-serif;
+    font: 700 17px/1.3 Manrope, sans-serif;
     letter-spacing: -.025em;
 }
 
@@ -4035,7 +4035,7 @@ body {
     min-height: 0;
     margin: 0;
     color: #b6c3cf;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.7;
 }
 
@@ -4048,7 +4048,7 @@ body {
 
 .service-card li {
     color: #c8d1da;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.55;
 }
 
@@ -4152,13 +4152,13 @@ body {
 .service-card:nth-child(n) h3 {
     margin-bottom: 10px;
     color: #f0f4f8;
-    font-size: 18px;
+    font-size: 17px;
 }
 
 .service-card:nth-child(n)>p {
     margin-bottom: 0;
     color: #b6c3cf;
-    font-size: 17px;
+    font-size: 16px;
 }
 
 .service-card:nth-child(n) ul {
@@ -4175,7 +4175,7 @@ body {
 .service-card:nth-child(n) li {
     display: flex;
     color: #c8d1da;
-    font-size: 17px;
+    font-size: 16px;
 }
 
 .service-card:nth-child(n) li span {
@@ -4362,20 +4362,20 @@ body {
 
 .map-tooltip-heading span {
     color: inherit;
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 700;
     letter-spacing: 1px;
 }
 
 .map-location-overlay .map-tooltip strong {
     color: #f2f4f7;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.3;
 }
 
 .map-location-overlay .map-tooltip small {
     color: #c1cbd7;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.5;
 }
 
@@ -4487,7 +4487,7 @@ body {
     gap: 8px;
     margin-bottom: 36px;
     color: #a7b8b2;
-    font-size: 17px;
+    font-size: 16px;
     transition: color .2s;
 }
 
@@ -4510,7 +4510,7 @@ body {
 .service-detail-copy h1 {
     margin: 17px 0 15px;
     color: #edf5f2;
-    font: 800 clamp(38px, 6vw, 72px)/1.02 Manrope, sans-serif;
+    font: 800 clamp(37px, 5.94vw, 71px)/1.02 Manrope, sans-serif;
     letter-spacing: -.06em;
 }
 
@@ -4518,7 +4518,7 @@ body {
     max-width: 620px;
     margin: 0;
     color: #b1c1bb;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.8;
 }
 
@@ -4558,7 +4558,7 @@ body {
 .service-detail-group>h2 {
     margin: 0 0 16px;
     color: #c5f2e4;
-    font: 700 17px/1.3 Manrope, sans-serif;
+    font: 700 16px/1.3 Manrope, sans-serif;
 }
 
 .service-topic-grid {
@@ -4627,13 +4627,13 @@ body {
 .topic-related-heading h2 {
     margin: 7px 0 5px;
     color: #edf5f2;
-    font: 700 22px/1.25 Manrope, sans-serif;
+    font: 700 21px/1.25 Manrope, sans-serif;
 }
 
 .topic-detail-summary p {
     margin: 0;
     color: #b1c1bb;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.65;
 }
 
@@ -4643,7 +4643,7 @@ body {
     align-items: center;
     gap: 8px;
     color: #78dfc2;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
 }
 
@@ -4687,7 +4687,7 @@ body {
     gap: 12px;
     padding: 15px 17px;
     color: #e4eeea;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 650;
     transition: color .18s ease;
 }
@@ -4728,13 +4728,13 @@ body {
 .service-topic h3 {
     margin: 0 0 9px;
     color: #edf5f2;
-    font: 700 17px/1.4 Manrope, sans-serif;
+    font: 700 16px/1.4 Manrope, sans-serif;
 }
 
 .service-topic p {
     margin: 0;
     color: #a7b8b2;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.75;
 }
 
@@ -4757,7 +4757,7 @@ body {
 .service-detail-cta h2 {
     margin: 9px 0 0;
     color: #edf5f2;
-    font: 700 clamp(18px, 2.5vw, 25px)/1.25 Manrope, sans-serif;
+    font: 700 clamp(17px, 2.475vw, 24px)/1.25 Manrope, sans-serif;
 }
 
 .service-detail-cta .button-primary {
@@ -4781,7 +4781,7 @@ body {
     border: 1px solid #d5f5e318;
     border-radius: 5px;
     color: #b1c1bb;
-    font-size: 17px;
+    font-size: 16px;
     transition: border-color .2s, color .2s;
 }
 
@@ -4875,13 +4875,13 @@ body {
 .talk-options-dialog h2 {
     margin: 12px 0 7px;
     color: #edf5f2;
-    font: 800 30px/1.1 Manrope, sans-serif;
+    font: 800 29px/1.1 Manrope, sans-serif;
 }
 
 .talk-options-dialog>p {
     margin: 0 0 22px;
     color: #a7b8b2;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.6;
 }
 
@@ -4915,12 +4915,12 @@ body {
 
 .talk-options-list strong {
     color: #edf5f2;
-    font-size: 17px;
+    font-size: 16px;
 }
 
 .talk-options-list small {
     color: #a7b8b2;
-    font-size: 17px;
+    font-size: 16px;
 }
 
 @media (max-width: 520px) {
