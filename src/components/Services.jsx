@@ -14,7 +14,7 @@ export default function Services() {
           <div className="card-top"><span>{service.number} / SERVICE</span><span className="service-icon">{service.icon}</span></div>
           <h3>{service.title}</h3><p>{service.summary}</p>
           <ul>{service.groups.flatMap((group) => group.topics).slice(0, 4).map((topic) => <li key={topic.slug}><span />{topic.title}</li>)}</ul>
-          <a href={getServiceHref(service)} aria-label={`Explore ${service.title}`}><ArrowUpRight size={18} /></a>
+          <a className="service-card-cta" href={getServiceHref(service)}>View details</a>
         </article>)}
       </div>
       <div className="service-note"><Network size={17} /><span>Need more than one service? We coordinate across teams, so your project works together from the start.</span><a href="#contact">Plan a project <ArrowUpRight size={14} /></a></div>

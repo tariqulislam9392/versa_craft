@@ -4757,6 +4757,31 @@ body {
     font-size: 17px;
 }
 
+.service-card>a.service-card-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    width: auto;
+    height: auto;
+    margin-top: auto;
+    padding: 10px 16px;
+    border: 1px solid #d1ae6970;
+    border-radius: 7px;
+    background: #d1ae6917;
+    color: #f0d28e;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+
+.service-card>a.service-card-cta:hover {
+    transform: translateY(-2px);
+    border-color: #d1ae69;
+    background: #d1ae6929;
+}
+
 .service-detail-cta {
     display: flex;
     align-items: center;
