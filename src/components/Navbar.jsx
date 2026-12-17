@@ -3,6 +3,7 @@ import { ArrowRight, ArrowUpRight, ChevronDown, Mail, Menu, MessageCircle, UserR
 import logo from '../assets/vcl-symbol-transparent.png';
 import basidAliPhoto from '../assets/team/basid-ali.png';
 import hmRubelMiahPhoto from '../assets/team/hm-rubel-miah.png';
+import isratJahanNiruPhoto from '../assets/team/israt-jahan-niru.png';
 import mdNaimHossainPhoto from '../assets/team/md-naim-hossain.png';
 import { getHomeHref, getServiceHref, getTopicHref, services } from './serviceCatalog';
 
@@ -30,6 +31,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [productsOpen, setProductsOpen] = useState(false);
   const [teamOpen, setTeamOpen] = useState(false);
+  const [advisorOpen, setAdvisorOpen] = useState(false);
   const [talkOptionsOpen, setTalkOptionsOpen] = useState(false);
   const [activeNavItem, setActiveNavItem] = useState(getActiveNavItem);
   const [activeCategory, setActiveCategory] = useState(() => {
@@ -43,6 +45,7 @@ export default function Navbar() {
     setOpen(false);
     setProductsOpen(false);
     setTeamOpen(false);
+    setAdvisorOpen(false);
     setTalkOptionsOpen(false);
   }, []);
 
@@ -52,7 +55,7 @@ export default function Navbar() {
   };
 
   useEffect(() => {
-    if (!open && !productsOpen && !teamOpen && !talkOptionsOpen) return undefined;
+    if (!open && !productsOpen && !teamOpen && !advisorOpen && !talkOptionsOpen) return undefined;
 
     const handlePointerDown = (event) => {
       if (!headerRef.current?.contains(event.target) && !talkDialogRef.current?.contains(event.target)) closeMenus();
@@ -67,7 +70,7 @@ export default function Navbar() {
       document.removeEventListener('pointerdown', handlePointerDown);
       document.removeEventListener('keydown', handleKeyDown);
     };
-  }, [closeMenus, open, productsOpen, teamOpen, talkOptionsOpen]);
+  }, [closeMenus, open, productsOpen, teamOpen, advisorOpen, talkOptionsOpen]);
 
   useEffect(() => {
     const updateActiveNavItem = () => setActiveNavItem(getActiveNavItem());
@@ -84,6 +87,7 @@ export default function Navbar() {
       setOpen(false);
       setProductsOpen(false);
       setTeamOpen(false);
+      setAdvisorOpen(false);
       setTalkOptionsOpen(true);
     };
 
@@ -104,15 +108,18 @@ export default function Navbar() {
         </a>
         <div className={`nav-links${open ? ' nav-links-open' : ''}`}>
           <a className={activeNavItem === 'home' ? 'nav-active' : ''} href={getHomeHref()} onClick={closeMenus} aria-current={activeNavItem === 'home' ? 'page' : undefined}>Home</a>
-          <button className={`nav-products${productsOpen ? ' is-open' : ''}${activeNavItem === 'services' ? ' nav-active' : ''}`} type="button" aria-expanded={productsOpen} aria-controls="products-mega-menu" onClick={() => { setProductsOpen(!productsOpen); setTeamOpen(false); }}>
+          <button className={`nav-products${productsOpen ? ' is-open' : ''}${activeNavItem === 'services' ? ' nav-active' : ''}`} type="button" aria-expanded={productsOpen} aria-controls="products-mega-menu" onClick={() => { setProductsOpen(!productsOpen); setTeamOpen(false); setAdvisorOpen(false); }}>
             Services <ChevronDown size={14} />
           </button>
-          <button className={`nav-products${teamOpen ? ' is-open' : ''}`} type="button" aria-expanded={teamOpen} aria-controls="team-mega-menu" onClick={() => { setTeamOpen(!teamOpen); setProductsOpen(false); }}>
+          <button className={`nav-products${teamOpen ? ' is-open' : ''}`} type="button" aria-expanded={teamOpen} aria-controls="team-mega-menu" onClick={() => { setTeamOpen(!teamOpen); setProductsOpen(false); setAdvisorOpen(false); }}>
             Team <ChevronDown size={14} />
+          </button>
+          <button className={`nav-products${advisorOpen ? ' is-open' : ''}`} type="button" aria-expanded={advisorOpen} aria-controls="advisor-mega-menu" onClick={() => { setAdvisorOpen(!advisorOpen); setProductsOpen(false); setTeamOpen(false); }}>
+            Advisor <ChevronDown size={14} />
           </button>
           {links.map((link) => <a key={link.label} className={activeNavItem === link.key ? 'nav-active' : ''} href={link.href} onClick={closeMenus} aria-current={activeNavItem === link.key ? 'page' : undefined}>{link.label}</a>)}
         </div>
-        <button className="menu-toggle" type="button" onClick={() => { setOpen(!open); setProductsOpen(false); setTeamOpen(false); }} aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}>
+        <button className="menu-toggle" type="button" onClick={() => { setOpen(!open); setProductsOpen(false); setTeamOpen(false); setAdvisorOpen(false); }} aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}>
           {open ? <X size={22} /> : <Menu size={22} />}
         </button>
       </nav>
@@ -175,6 +182,23 @@ export default function Navbar() {
               <p className="team-member-role">Senior Executive</p>
               <p className="team-member-department">Digital Growth and Creative Unit<br />Marketing and Brand Division</p>
             </article>
+          </div>
+        </div>
+      )}
+
+      {advisorOpen && (
+        <div className="team-mega-menu" id="advisor-mega-menu">
+          <div className="team-menu-heading">
+            <span className="eyebrow">OUR ADVISORS</span>
+            <h2>Meet our advisor</h2>
+          </div>
+          <div className="team-card-grid advisor-card-grid">
+            <a className="team-template-card advisor-template-card" href="https://www.facebook.com/I.J.Niru?rdid=PFUIx4zUcLLn26cP&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CCQp8XK6J%2F#" target="_blank" rel="noreferrer">
+              <img className="team-member-photo" src={isratJahanNiruPhoto} alt="Israt Jahan Niru" />
+              <h3>Israt Jahan Niru</h3>
+              <p className="team-member-role">Author</p>
+              <span className="advisor-profile-link">View Facebook profile <ArrowUpRight size={14} /></span>
+            </a>
           </div>
         </div>
       )}

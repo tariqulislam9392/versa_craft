@@ -11,7 +11,7 @@ function SocialIcon({ name }) {
 const socialLinks = [
   { name: 'WhatsApp', href: 'https://wa.me/8801818848850', external: true },
   { name: 'Email', href: 'mailto:info@versacraft.co', external: false },
-  { name: 'LinkedIn', href: 'https://www.linkedin.com/company/versacraftlimited', external: true },
+  { name: 'LinkedIn', href: 'https://www.linkedin.com/in/versacraft-limited-500828408/', external: true },
 ];
 
 export default function Footer() {

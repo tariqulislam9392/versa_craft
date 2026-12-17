@@ -3718,6 +3718,35 @@ body {
     font: 700 clamp(19px, 2.376vw, 27px)/1.25 Manrope, sans-serif;
 }
 
+#advisor-mega-menu {
+    min-height: 150px;
+}
+
+#advisor-mega-menu .advisor-card-grid {
+    grid-template-columns: minmax(0, 300px);
+    justify-content: center;
+}
+
+.advisor-template-card {
+    border-radius: 10px;
+    transition: background .2s, transform .2s;
+}
+
+.advisor-template-card:hover {
+    background: #f3f7fa;
+    transform: translateY(-2px);
+}
+
+.advisor-profile-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 14px;
+    color: #3499d7;
+    font-size: 16px;
+    font-weight: 700;
+}
+
 .team-card-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 300px));
