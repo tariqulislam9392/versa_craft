@@ -11,11 +11,18 @@ const selectedServiceCategoryKey = 'versaCraftSelectedServiceCategory';
 const whatsappHref = 'https://wa.me/8801818848850';
 
 const links = [
-  { label: 'About', href: getHomeHref('about') },
-  { label: 'Industries', href: getHomeHref('industries') },
-  { label: 'Client List', href: getHomeHref('partners') },
-  { label: 'Our Supporting Partner', href: getHomeHref('partners') },
+  { label: 'About', href: getHomeHref('about'), key: 'about' },
+  { label: 'Industries', href: getHomeHref('industries'), key: 'industries' },
+  { label: 'Client List', href: getHomeHref('partners'), key: 'partners' },
+  { label: 'Our Supporting Partner', href: getHomeHref('partners'), key: 'partners' },
 ];
+
+const getActiveNavItem = () => {
+  const query = new URLSearchParams(window.location.search);
+  if (query.has('service') || query.has('topic')) return 'services';
+  const hash = window.location.hash.slice(1);
+  return hash || 'home';
+};
 
 export default function Navbar() {
   const headerRef = useRef(null);
@@ -24,6 +31,7 @@ export default function Navbar() {
   const [productsOpen, setProductsOpen] = useState(false);
   const [teamOpen, setTeamOpen] = useState(false);
   const [talkOptionsOpen, setTalkOptionsOpen] = useState(false);
+  const [activeNavItem, setActiveNavItem] = useState(getActiveNavItem);
   const [activeCategory, setActiveCategory] = useState(() => {
     const savedSlug = window.localStorage.getItem(selectedServiceCategoryKey);
     const savedIndex = serviceCategories.findIndex((category) => category.slug === savedSlug);
@@ -62,6 +70,16 @@ export default function Navbar() {
   }, [closeMenus, open, productsOpen, teamOpen, talkOptionsOpen]);
 
   useEffect(() => {
+    const updateActiveNavItem = () => setActiveNavItem(getActiveNavItem());
+    window.addEventListener('hashchange', updateActiveNavItem);
+    window.addEventListener('popstate', updateActiveNavItem);
+    return () => {
+      window.removeEventListener('hashchange', updateActiveNavItem);
+      window.removeEventListener('popstate', updateActiveNavItem);
+    };
+  }, []);
+
+  useEffect(() => {
     const handleOpenContactOptions = () => {
       setOpen(false);
       setProductsOpen(false);
@@ -85,14 +103,14 @@ export default function Navbar() {
           <span className="brand-name">VersaCraft <small>Limited</small></span>
         </a>
         <div className={`nav-links${open ? ' nav-links-open' : ''}`}>
-          <a href={getHomeHref()} onClick={closeMenus}>Home</a>
-          <button className={`nav-products${productsOpen ? ' is-open' : ''}`} type="button" aria-expanded={productsOpen} aria-controls="products-mega-menu" onClick={() => { setProductsOpen(!productsOpen); setTeamOpen(false); }}>
+          <a className={activeNavItem === 'home' ? 'nav-active' : ''} href={getHomeHref()} onClick={closeMenus} aria-current={activeNavItem === 'home' ? 'page' : undefined}>Home</a>
+          <button className={`nav-products${productsOpen ? ' is-open' : ''}${activeNavItem === 'services' ? ' nav-active' : ''}`} type="button" aria-expanded={productsOpen} aria-controls="products-mega-menu" onClick={() => { setProductsOpen(!productsOpen); setTeamOpen(false); }}>
             Services <ChevronDown size={14} />
           </button>
           <button className={`nav-products${teamOpen ? ' is-open' : ''}`} type="button" aria-expanded={teamOpen} aria-controls="team-mega-menu" onClick={() => { setTeamOpen(!teamOpen); setProductsOpen(false); }}>
             Team <ChevronDown size={14} />
           </button>
-          {links.map((link) => <a key={link.label} href={link.href} onClick={closeMenus}>{link.label}</a>)}
+          {links.map((link) => <a key={link.label} className={activeNavItem === link.key ? 'nav-active' : ''} href={link.href} onClick={closeMenus} aria-current={activeNavItem === link.key ? 'page' : undefined}>{link.label}</a>)}
         </div>
         <button className="menu-toggle" type="button" onClick={() => { setOpen(!open); setProductsOpen(false); setTeamOpen(false); }} aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}>
           {open ? <X size={22} /> : <Menu size={22} />}
